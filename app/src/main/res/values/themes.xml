@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CamMonitor" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorPrimaryVariant">#7C3AED</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#0B0B15</item>
+        <item name="android:statusBarColor">#0B0B15</item>
+        <item name="android:navigationBarColor">#0B0B15</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Simple ship silhouette for notification -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,3 L16,17 L12,14 L8,17 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,12 L4,16 L8,14 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,12 L20,16 L16,14 Z" />
+</vector>

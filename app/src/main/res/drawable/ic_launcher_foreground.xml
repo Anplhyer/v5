@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple 2D pilot / spaceship character -->
+    <!-- Body -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M54,30 L68,70 L54,62 L40,70 Z" />
+    <!-- Cockpit -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M54,38 L60,55 L54,52 L48,55 Z" />
+    <!-- Wings -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M40,55 L28,65 L40,60 Z" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M68,55 L80,65 L68,60 Z" />
+    <!-- Engine glow -->
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M50,68 L54,78 L58,68 Z" />
+</vector>
